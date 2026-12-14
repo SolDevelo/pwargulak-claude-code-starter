@@ -1,6 +1,7 @@
-# Claude Code starter: notes the agent reads, and /wrap
+# Piotr Wargulak's Claude Code starter: notes the agent reads, and /wrap
 
-A minimal setup from the Lunch & Learn talk *Teaching the agent how I work*. It does two things:
+A minimal version of my own setup, from the Lunch & Learn talk *Teaching the agent how I work*. It is one
+developer's way of working, not a company standard. It does two things:
 
 1. **Every session starts with your notes.** Cross-project notes load in every session. A project's notes load
    when a session starts inside that project's git repo, through a small `SessionStart` hook.
